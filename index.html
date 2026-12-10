@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>محمد شرف بسيوني | السيرة الذاتية</title>
+<meta name="claude:search" content="An interactive bilingual Arabic and English CV website for a technical administrator who uses AI in administration. Visitors ask questions in a chat console that answers from the CV, browse a career timeline, open certificates in a viewer and download PDF CVs. Navy, purple and orange brand colours on a light blue-grey ground. Also known as a resume site or online portfolio.">
+<meta name="description" content="محمد شرف بسيوني، إداري تقني يوظف الذكاء الاصطناعي في الإدارة، مطور ويب ومدرب تقنية معلومات. السيرة الذاتية التفاعلية والشهادات.">
+<meta property="og:title" content="محمد شرف بسيوني | السيرة الذاتية">
+<meta property="og:description" content="إداري تقني يوظف الذكاء الاصطناعي في الإدارة. اسأل سيرتي الذاتية مباشرة.">
+<meta name="theme-color" content="#262261">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%237762FF' stroke='%23F2BB53' stroke-width='4'/%3E%3Ctext x='32' y='41' font-size='26' font-family='Arial' font-weight='700' fill='white' text-anchor='middle'%3EMS%3C/text%3E%3C/svg%3E">
+<style>
+/* VOICE: confident professional, warm, precise
+   IDEA: the CV behaves like an AI model you can question
+   PICTURE: a live chat console that answers from the CV
+   COLOUR and TYPE: mist ground, navy bands, purple accent, orange and gold sparks; IBM Plex Sans Arabic
+   LAYOUT: console-led hero, navy AI band, metro timeline, certificate vault, contact band */
+@font-face{font-family:'Plex';font-weight:400;font-display:swap;src:url(assets/fonts/ibm-plex-sans-arabic-arabic-400-normal.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
+@font-face{font-family:'Plex';font-weight:400;font-display:swap;src:url(assets/fonts/ibm-plex-sans-arabic-latin-400-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Plex';font-weight:500;font-display:swap;src:url(assets/fonts/ibm-plex-sans-arabic-arabic-500-normal.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
+@font-face{font-family:'Plex';font-weight:500;font-display:swap;src:url(assets/fonts/ibm-plex-sans-arabic-latin-500-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Plex';font-weight:600;font-display:swap;src:url(assets/fonts/ibm-plex-sans-arabic-arabic-600-normal.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
+@font-face{font-family:'Plex';font-weight:600;font-display:swap;src:url(assets/fonts/ibm-plex-sans-arabic-latin-600-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Plex';font-weight:700;font-display:swap;src:url(assets/fonts/ibm-plex-sans-arabic-arabic-700-normal.woff2) format('woff2');unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
+@font-face{font-family:'Plex';font-weight:700;font-display:swap;src:url(assets/fonts/ibm-plex-sans-arabic-latin-700-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+:root{color-scheme:light;--bg:#EFF2FA;--ink:#1d1b45;--mute:#5d5b84;--navy:#262261;--deep:#1a1747;--pu:#7762FF;--pu2:#ecebff;--or:#F6921E;--gold:#F2BB53;--line:#d7dcef;--card:#fff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 'Plex',system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--or);outline-offset:2px;border-radius:6px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,16px)}
+.band{padding:clamp(40px,6vw,88px) 0}
+h2{font-size:clamp(26px,3.4vw,38px);line-height:1.15;margin:0 0 10px;color:var(--navy);text-wrap:balance}
+.lead{color:var(--mute);max-width:62ch;margin:0 0 32px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:10px 18px;border-radius:12px;border:1.5px solid var(--navy);background:var(--navy);color:#fff;text-decoration:none;font-weight:600;font-size:15px}
+.btn.ghost{background:transparent;color:var(--navy)}
+.btn svg{width:18px;height:18px}
+.promo{background:#FFF6E8;border-inline-start:4px solid var(--or);border-radius:10px;padding:8px 12px;margin:6px 0 8px;font-size:14.5px}.promo b{color:var(--navy)}.promo span{color:var(--mute)}
+.xtag{display:inline-block;font-size:12.5px;font-weight:600;color:#9a5a00;background:#FFF3E2;border-radius:6px;padding:0 8px;margin-inline-start:6px}
+.ed p.aw{color:var(--navy);font-weight:600}
+.note2{font-size:14px;color:var(--mute);margin:-4px 0 10px;line-height:1.55}
+.tags em{font-style:normal;font-size:13px;font-weight:600;color:var(--mute);align-self:center}
+.tags span.hi{background:var(--navy);color:#fff;border-color:var(--navy)}
+.sg .tags+.tags{margin-top:8px}
+.sg.wide{grid-column:span 2}
+.pt{display:flex;justify-content:space-between;gap:8px;align-items:center;margin-bottom:8px}.pt .tg{margin:0}
+.stt{font-size:12.5px;font-weight:600;border-radius:6px;padding:1px 8px;white-space:nowrap}
+.stt.done{color:#1e7a4a;background:#e5f6ec}.stt.des{color:var(--pu);background:#efedff}.stt.wip{color:#9a5a00;background:#FFF3E2}
+.tools{display:flex;flex-wrap:wrap;align-items:center;gap:10px 22px;margin-top:28px;padding:16px 20px;border:1px solid #ffffff1f;border-radius:16px}
+.tools b{color:var(--gold);font-size:15px}.tools span{display:inline-flex;align-items:center;gap:8px;font-size:15px}.tools svg{width:20px;height:20px;fill:#fff}
+.tools svg.lu{fill:none;stroke:#fff;stroke-width:1.75}
+.vis{margin-top:22px;border-inline-start:4px solid var(--gold);padding:4px 18px}
+.vis h3{margin:0 0 6px;font-size:19px}.vis p{margin:0;color:#d8d6ff}.vis p.eq{color:#fff;margin-bottom:6px}.vis p.eq b{color:var(--gold)}
+@media(max-width:980px){.sg.wide{grid-column:auto}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:20;background:rgba(239,242,250,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:16px;min-height:64px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;color:var(--navy);text-decoration:none;white-space:nowrap}
+.av{width:36px;height:36px;border-radius:50%;background:var(--pu);border:3px solid var(--gold);color:#fff;display:grid;place-items:center;font-size:10px;letter-spacing:.02em;font-weight:700;flex:none}
+.links{display:flex;gap:4px;margin-inline-start:auto;overflow-x:auto;scrollbar-width:none}
+.links a{flex:none;text-decoration:none;color:var(--mute);font-size:15px;padding:8px 12px;border-radius:10px}
+.links a:hover{background:#fff;color:var(--navy)}
+.lang{flex:none;min-height:40px;padding:6px 14px;border-radius:10px;border:1.5px solid var(--pu);background:#fff;color:var(--pu);font-weight:700}
+@media(max-width:820px){.links{display:none}.lang{margin-inline-start:auto}}
+</style>
+<nav class="nav"><div class="wrap">
+ <a class="brand" href="#top"><span class="av" data-t="mono">M_A</span><span data-t="name">محمد شرف</span></a>
+ <div class="links" id="links"></div>
+ <button class="lang" id="lang" type="button" aria-label="Switch language">EN</button>
+</div></nav>
+
+<style>
+.hero{padding:clamp(32px,5vw,72px) 0 clamp(40px,5vw,72px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,4vw,56px);align-items:center}
+.kick{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:4px 14px 4px 6px;font-size:14px;color:var(--mute)}
+[dir=rtl] .kick{padding:4px 6px 4px 14px}
+.dot{width:10px;height:10px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 4px #22c55e33}
+.hero h1{font-size:clamp(38px,5.4vw,60px);line-height:1.08;margin:18px 0 12px;color:var(--navy);letter-spacing:-.01em;text-wrap:balance}
+.hero .role{font-size:clamp(18px,2vw,21px);font-weight:500;color:var(--pu);margin:0 0 16px}
+.hero p.intro{color:var(--mute);margin:0 0 26px;max-width:52ch}
+.facts{display:flex;flex-wrap:wrap;gap:8px 18px;margin:0 0 28px;padding:0;list-style:none;font-size:15px}
+.facts li{display:flex;align-items:center;gap:7px}
+.facts b{color:var(--navy)}
+.acts{display:flex;flex-wrap:wrap;gap:10px}
+/* console */
+.con{background:var(--navy);color:#fff;border-radius:22px;box-shadow:0 30px 60px -28px #262261aa,0 0 0 1px #ffffff14 inset;overflow:hidden;display:flex;flex-direction:column;min-height:520px;position:relative}
+.con:before{content:"";position:absolute;inset-inline-end:-60px;top:-178px;width:220px;height:220px;border-radius:50%;border:30px solid var(--pu);opacity:.45;pointer-events:none}
+.ch{display:flex;align-items:center;gap:12px;padding:16px 20px;border-bottom:1px solid #ffffff1f;position:relative}
+.ch .av{width:42px;height:42px;font-size:11px}
+.ch b{display:block;line-height:1.2}
+.ch small{color:#c9c6ff;font-size:13px}
+.ch .live{margin-inline-start:auto;font-size:12px;color:var(--gold);border:1px solid #F2BB5366;border-radius:999px;padding:2px 10px}
+.msgs{flex:1;overflow-y:auto;padding:20px;display:flex;flex-direction:column;gap:14px;max-height:400px;position:relative}
+.m{max-width:88%;padding:12px 16px;border-radius:16px;font-size:15.5px;line-height:1.75}
+.m.bot{background:#ffffff12;border:1px solid #ffffff1c;border-start-start-radius:4px;align-self:flex-start}
+.m.me{background:var(--pu);align-self:flex-end;border-start-end-radius:4px}
+.m .go{display:inline-block;margin-top:8px;color:var(--gold);font-weight:600;font-size:14px;text-decoration:none;border-bottom:1px solid #F2BB5366}
+.caret{display:inline-block;width:8px;height:1.1em;background:var(--gold);vertical-align:-3px;margin-inline-start:2px;animation:bl 1s steps(2) infinite}
+@keyframes bl{50%{opacity:0}}
+.chips{display:flex;gap:8px;padding:0 20px 12px;overflow-x:auto;scrollbar-width:thin;position:relative}
+.chips button{flex:none;min-height:40px;border-radius:999px;border:1px solid #ffffff33;background:transparent;color:#fff;padding:6px 14px;font-size:14px}
+.chips button:hover{background:#ffffff14;border-color:var(--gold)}
+.ask{display:flex;gap:10px;padding:14px 20px 20px;position:relative}
+.ask input{flex:1;min-height:48px;border-radius:14px;border:1px solid #ffffff2e;background:#ffffff0d;color:#fff;padding:10px 16px;font:inherit;font-size:16px}
+.ask input::placeholder{color:#b9b6e8}
+.ask button{width:48px;height:48px;border-radius:14px;border:0;background:var(--or);color:var(--navy);display:grid;place-items:center;flex:none}
+.ask button svg{width:22px;height:22px}
+[dir=rtl] .ask button svg{transform:scaleX(-1)}
+.note{font-size:12.5px;color:#b9b6e8;padding:0 20px 14px;margin:-8px 0 0;position:relative}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr}.con{min-height:460px}}
+</style>
+<header class="hero" id="top"><div class="wrap">
+ <div>
+  <span class="kick"><span class="dot"></span><span data-t="kick"></span></span>
+  <h1 data-t="name"></h1>
+  <p class="role" data-t="title"></p>
+  <p class="intro" data-t="summary"></p>
+  <ul class="facts" id="facts"></ul>
+  <div class="acts" id="cvbtns"></div>
+ </div>
+ <section class="con" aria-label="Ask my CV">
+  <div class="ch"><span class="av" data-t="mono"></span><div><b data-t="conT"></b><small data-t="conS"></small></div><span class="live" data-t="live"></span></div>
+  <div class="msgs" id="msgs" aria-live="polite"></div>
+  <div class="chips" id="chips"></div>
+  <form class="ask" id="ask"><input id="q" autocomplete="off" aria-label="Question"><button type="submit" aria-label="Send"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15M13 6l6 6-6 6"/></svg></button></form>
+  <p class="note" data-t="note"></p>
+ </section>
+</div></header>
+
+<style>
+.ai{background:var(--navy);color:#fff}
+.ai h2{color:#fff}.ai .lead{color:#c9c6ff}
+.flow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;margin:8px 0 40px;counter-reset:s}
+.st{position:relative;padding:0 10px;text-align:center}
+.st .n{width:64px;height:64px;margin:0 auto 12px;border-radius:18px;display:grid;place-items:center;background:#ffffff10;border:1.5px solid #ffffff2a;position:relative;z-index:1}
+.st .n svg{width:30px;height:30px}
+.st:nth-child(3) .n{background:var(--pu);border-color:var(--gold);box-shadow:0 0 0 8px #7762FF33}
+.st:not(:last-child):after{content:"";position:absolute;top:32px;inset-inline-start:calc(50% + 40px);inset-inline-end:calc(-50% + 40px);border-top:2px dashed #F2BB5388}
+.st b{display:block;font-size:16px}
+.st span{display:block;font-size:14px;color:#c9c6ff;line-height:1.5;margin-top:4px}
+.uses{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;list-style:none;padding:0;margin:0}
+.uses li{background:#ffffff0b;border:1px solid #ffffff1f;border-radius:16px;padding:18px 20px;display:flex;gap:14px}
+.uses i{font-style:normal;flex:none;width:30px;height:30px;border-radius:9px;background:var(--or);color:var(--navy);display:grid;place-items:center;font-weight:700;font-size:14px}
+@media(max-width:860px){.flow{grid-template-columns:1fr;gap:18px}.st{display:grid;grid-template-columns:64px 1fr;gap:14px;text-align:start;align-items:center}.st .n{margin:0}.st:not(:last-child):after{top:64px;bottom:-18px;inset-inline-start:31px;inset-inline-end:auto;border-top:0;border-inline-start:2px dashed #F2BB5388}.uses{grid-template-columns:1fr}}
+</style>
+<section class="ai band" id="ai"><div class="wrap">
+ <h2 data-t="aiH"></h2>
+ <p class="lead" data-t="aiL"></p>
+ <div class="flow" id="flow"></div>
+ <ul class="uses" id="uses"></ul>
+ <div class="tools" id="tools"></div>
+ <div class="vis" id="vis"></div>
+</div></section>
+
+<style>
+.tl{list-style:none;margin:0;padding:0;position:relative}
+.tl:before{content:"";position:absolute;inset-inline-start:11px;top:8px;bottom:8px;width:4px;border-radius:4px;background:linear-gradient(var(--pu),var(--or) 55%,var(--line))}
+.tl>li{position:relative;padding-inline-start:46px;margin-bottom:22px}
+.tl>li:before{content:"";position:absolute;inset-inline-start:2px;top:20px;width:22px;height:22px;border-radius:50%;background:#fff;border:5px solid var(--pu)}
+.tl>li.now:before{border-color:var(--gold);background:var(--pu);box-shadow:0 0 0 6px #7762FF2b}
+.job{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 22px}
+.jh{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 16px;align-items:baseline}
+.jh h3{margin:0;font-size:19px;color:var(--navy);line-height:1.35}
+.when{white-space:nowrap;font-size:14px;font-weight:600;color:var(--pu);background:var(--pu2);border-radius:8px;padding:2px 10px}
+.org{color:var(--mute);font-size:15px;margin:2px 0 8px}
+.job ul{margin:0;padding-inline-start:20px}.job li{margin:4px 0}.job li::marker{color:var(--pu)}
+.cols{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.edu{display:grid;gap:14px}
+.ed{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 22px}
+.ed h3{margin:0 0 2px;font-size:17px;color:var(--navy)}
+.ed p{margin:6px 0 0;font-size:15px;color:#3d3b6a}
+h3.sub{font-size:20px;color:var(--navy);margin:0 0 14px}
+@media(max-width:900px){.cols{grid-template-columns:1fr}}
+</style>
+<section class="band" id="exp"><div class="wrap">
+ <h2 data-t="expH"></h2>
+ <p class="lead" data-t="expL"></p>
+ <div class="cols">
+  <ol class="tl" id="tl"></ol>
+  <div><h3 class="sub" data-t="eduH"></h3><div class="edu" id="edu"></div></div>
+ </div>
+</div></section>
+
+<style>
+#skills{background:#fff;border-block:1px solid var(--line)}
+.sk{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.sg h3{font-size:17px;margin:0 0 12px;color:var(--navy);display:flex;align-items:center;gap:8px}
+.sg h3:before{content:"";width:10px;height:10px;border-radius:3px;background:var(--pu)}
+.sg:first-child h3:before{background:var(--or)}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tags span{font-size:14.5px;border:1px solid var(--line);background:var(--bg);border-radius:10px;padding:5px 12px}
+.sg:first-child .tags span{background:var(--navy);color:#fff;border-color:var(--navy)}
+@media(max-width:980px){.sk{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.sk{grid-template-columns:1fr}}
+</style>
+<section class="band" id="skills"><div class="wrap">
+ <h2 data-t="skH"></h2>
+ <p class="lead" data-t="skL"></p>
+ <div class="sk" id="sk"></div>
+</div></section>
+
+<style>
+.filt{display:flex;flex-wrap:wrap;gap:8px;margin:-12px 0 22px}
+.filt button{min-height:42px;border-radius:999px;border:1.5px solid var(--line);background:#fff;color:var(--ink);padding:6px 16px;font-size:15px}
+.filt button[aria-pressed=true]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.vault{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 18px;scrollbar-width:thin}
+.cert{flex:0 0 clamp(230px,28vw,300px);scroll-snap-align:start;background:#fff;border:1px solid var(--line);border-radius:18px;padding:10px;text-align:start;color:inherit;display:flex;flex-direction:column}
+.cert:hover{border-color:var(--pu);box-shadow:0 14px 30px -20px #262261}
+.cert .ph{aspect-ratio:4/3;border-radius:12px;background:var(--bg);display:grid;place-items:center;overflow:hidden}
+.cert img{max-width:100%;max-height:100%;object-fit:contain}
+.cert b{display:block;margin:10px 6px 0;font-size:15.5px;color:var(--navy);line-height:1.4}
+.cert small{display:block;margin:2px 6px 4px;color:var(--mute);font-size:13.5px}
+.vnav{display:flex;gap:8px;justify-content:flex-end}
+.vnav button{width:44px;height:44px;border-radius:12px;border:1.5px solid var(--line);background:#fff;color:var(--navy);font-size:20px}
+.priv{font-size:13.5px;color:var(--mute);margin:6px 0 0}
+dialog{border:0;padding:0;border-radius:18px;max-width:min(1100px,94vw);width:100%;background:#fff;box-shadow:0 40px 80px -30px #000}
+dialog::backdrop{background:#1a1747d9}
+.lb{display:flex;flex-direction:column;max-height:92vh}
+.lb .top{display:flex;align-items:center;gap:12px;padding:12px 16px;border-bottom:1px solid var(--line)}
+.lb .top b{color:var(--navy)}.lb .top small{color:var(--mute);display:block;font-size:13.5px}
+.lb .top div{flex:1}
+.lb .x{width:44px;height:44px;border-radius:12px;border:1.5px solid var(--line);background:#fff;font-size:20px;color:var(--navy)}
+.lb .img{overflow:auto;background:var(--bg);display:grid;place-items:center;padding:12px;flex:1}
+.lb .img img{max-width:100%;max-height:74vh;object-fit:contain;border-radius:6px}
+</style>
+<section class="band" id="certs"><div class="wrap">
+ <h2 data-t="ceH"></h2>
+ <p class="lead" data-t="ceL"></p>
+ <div class="filt" id="filt"></div>
+ <div class="vault" id="vault"></div>
+ <div class="vnav"><button type="button" id="vp" aria-label="Previous">‹</button><button type="button" id="vn" aria-label="Next">›</button></div>
+ <p class="priv" data-t="priv"></p>
+</div></section>
+<dialog id="dlg"><div class="lb"><div class="top"><div><b id="dt"></b><small id="ds"></small></div><button class="x" type="button" id="dprev" aria-label="Previous">‹</button><button class="x" type="button" id="dnext" aria-label="Next">›</button><button class="x" type="button" id="dx" aria-label="Close">×</button></div><div class="img"><img id="di" alt=""></div></div></dialog>
+
+<style>
+#projects{background:#fff;border-block:1px solid var(--line)}
+.pj{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.p{border:1px solid var(--line);border-radius:18px;padding:22px;background:var(--bg);display:flex;flex-direction:column}
+.p.big{background:var(--navy);color:#fff;border-color:var(--navy);position:relative;overflow:hidden}
+.p.big:after{content:"";position:absolute;inset-inline-end:-75px;top:-75px;width:150px;height:150px;border-radius:50%;border:22px solid var(--or);opacity:.4}
+.p .tg{font-size:13px;font-weight:600;color:var(--pu);margin-bottom:8px}
+.p.big .tg{color:var(--gold)}
+.p h3{margin:0 0 8px;font-size:19px;color:var(--navy);line-height:1.35}
+.p.big h3{color:#fff;font-size:clamp(22px,2.6vw,28px)}
+.p p{margin:0;font-size:15px;color:#3d3b6a}
+.p.big p{color:#d8d6ff;font-size:16px;max-width:40ch;position:relative;z-index:1}
+.play{width:72px;height:52px;border-radius:14px;background:var(--or);display:grid;place-items:center;margin:0 0 22px}
+.play:after{content:"";border-style:solid;border-width:11px 0 11px 18px;border-color:transparent transparent transparent var(--navy)}
+.p.big .btn{margin-top:auto;align-self:flex-start;background:var(--gold);border-color:var(--gold);color:var(--navy);position:relative;z-index:1}
+.p.big p{margin-bottom:22px}
+@media(max-width:980px){.pj{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.pj{grid-template-columns:1fr}.p.big{grid-row:auto}}
+</style>
+<section class="band" id="projects"><div class="wrap">
+ <h2 data-t="pjH"></h2>
+ <p class="lead" data-t="pjL"></p>
+ <div class="pj" id="pj"></div>
+</div></section>
+
+<style>
+.ct{background:var(--deep);color:#fff}
+.ct .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,4vw,56px);align-items:center}
+.ct h2{color:#fff}.ct .lead{color:#c9c6ff;margin-bottom:24px}
+.mail{display:flex;align-items:center;gap:10px;flex-wrap:wrap;background:#ffffff0d;border:1px solid #ffffff26;border-radius:14px;padding:12px 14px;margin-bottom:12px}
+.mail span{flex:1;font-size:16px;overflow-wrap:anywhere}
+.mail button{min-height:40px;border-radius:10px;border:0;background:var(--gold);color:var(--navy);font-weight:700;padding:6px 14px}
+.cl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.cl a{display:flex;align-items:center;gap:12px;min-height:60px;padding:12px 16px;border-radius:14px;background:#ffffff0d;border:1px solid #ffffff26;text-decoration:none}
+.cl a:hover{border-color:var(--gold)}
+.cl svg{width:24px;height:24px;flex:none;color:var(--gold)}
+.cl b{display:block;font-size:15px}.cl small{color:#b9b6e8;font-size:13px}
+.cvs{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.cvs .btn{background:var(--or);border-color:var(--or);color:var(--navy)}
+.cvs .btn.ghost{background:transparent;border-color:#ffffff55;color:#fff}
+footer{background:var(--deep);color:#8f8cc4;font-size:13.5px;border-top:1px solid #ffffff1a;padding:18px 0}
+@media(max-width:860px){.ct .wrap{grid-template-columns:1fr}}
+@media(max-width:480px){.cl{grid-template-columns:1fr}}
+</style>
+<style>
+.gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:200px;gap:14px}
+.gal .big{grid-column:span 2;grid-row:span 2}.gal .tall{grid-row:span 2}
+.ph1{position:relative;padding:0;border:0;border-radius:18px;overflow:hidden;background:var(--navy);text-align:start}
+.ph1 img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}
+.ph1:hover img{transform:scale(1.04)}
+.ph1 span{position:absolute;inset-inline:0;bottom:0;padding:28px 14px 12px;background:linear-gradient(transparent,#1a1747e6);color:#fff;font-size:14.5px;font-weight:500}
+.ph0{border:2px dashed var(--line);border-radius:18px;display:grid;place-items:center;align-content:center;gap:10px;color:#a3a8c8;background:#fff}
+.ph0 svg{width:40px;height:40px}.ph0 span{font-size:15px;color:var(--mute);max-width:30ch;text-align:center;padding:0 16px}
+@media(max-width:820px){.gal{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:150px}}
+</style>
+<section class="band" id="trainees"><div class="wrap">
+ <h2 data-t="galH"></h2>
+ <p class="lead" data-t="galL"></p>
+ <div class="gal" id="gal"></div>
+</div></section>
+
+<section class="ct band" id="contact"><div class="wrap">
+ <div><h2 data-t="ctH"></h2><p class="lead" data-t="ctL"></p>
+  <div class="mail"><span dir="ltr" id="em"></span><button type="button" id="copy" data-t="copy"></button></div>
+  <div class="cvs" id="cvs"></div>
+ </div>
+ <div class="cl" id="cl"></div>
+</div></section>
+<footer><div class="wrap" data-t="foot"></div></footer>
+
+<script>
+{
+const D={"cv": {"ar": {"dir": "rtl", "name": "محمد شرف بسيوني", "title": "الإدارة التقنية | تطوير العمليات المؤسسية بالذكاء الاصطناعي | تطوير البرمجيات", "location": "مكة المكرمة، المملكة العربية السعودية", "summary": "متخصص في الإدارة التقنية وتطوير العمليات المؤسسية بخبرة تجمع بين الإدارة وتطوير البرمجيات والذكاء الاصطناعي وخلفية أكاديمية في نظم المعلومات الإدارية. أعمل بالإدارة العامة لمعهد أم القرى العالي للتدريب وأسعى إلى توظيف المعرفة الإدارية والخبرة التقنية في بناء حلول رقمية ذكية وتطوير أساليب العمل ورفع الكفاءة التشغيلية بما يسهم في تحقيق التحول الرقمي وتحسين الأداء المؤسسي.", "ai": ["هندسة الأوامر وتصميم حلول الذكاء الاصطناعي", "أتمتة العمليات الإدارية وتطوير سير العمل", "تطوير البرمجيات المدعوم بالذكاء الاصطناعي", "تحليل البيانات ودعم اتخاذ القرارات", "التحول الرقمي وتطوير الأداء المؤسسي"], "promo": ["ترقية خلال 11 شهرًا", "من مدرب تقنية المعلومات الإدارية إلى الإدارة العامة"], "vision": "أسعى دائمًا إلى الجمع بين الإدارة والبرمجة والذكاء الاصطناعي لتطوير بيئة العمل، وبناء حلول رقمية ذكية تعزز الإنتاجية والكفاءة والابتكار.", "exp": [{"role": "إداري تقني – الإدارة العامة", "org": "معهد أم القرى العالي للتدريب، مكة المكرمة", "d": "22 يناير 2025 – حتى الآن", "now": true, "tag": "", "promo": true, "pts": ["تطوير العمليات المؤسسية وأتمتة الإجراءات باستخدام الذكاء الاصطناعي.", "تحليل الاحتياجات الإدارية وتصميم الحلول التقنية والتشغيلية.", "تطوير آليات التخطيط الأكاديمي والجداول التدريبية وإدارة بيانات المتدربين.", "تحليل البيانات وإعداد التقارير الداعمة لاتخاذ القرارات.", "تطوير المحتوى الأكاديمي والوثائق والأدلة التشغيلية.", "المساهمة في التحول الرقمي وتحسين الكفاءة المؤسسية."]}, {"role": "مدرب تقنية المعلومات الإدارية", "org": "معهد أم القرى العالي للتدريب، مكة المكرمة", "d": "13 فبراير 2024 – 21 يناير 2025", "now": false, "tag": "", "promo": false, "pts": ["تقديم برامج تدريبية في تقنية المعلومات الإدارية لمتدربي المعهد."]}, {"role": "مدرب حاسب آلي متخصص في البرمجة (نظام المشروعات الحرة)", "org": "أكاديمية كورسيز زون للاستشارات وتدريب البرمجيات، كفر الشيخ", "d": "يوليو 2023 – ديسمبر 2023", "now": false, "tag": "", "promo": false, "pts": ["تدريب المشاركين على المفاهيم البرمجية بأسلوب مبسط وتطبيقي.", "تقييمات إيجابية من المتدربين موثقة في شهادة الخبرة."]}, {"role": "مطور ويب (PHP)", "org": "Createivo، قسم تصميم وتطوير الويب، المنصورة", "d": "يوليو 2022 – سبتمبر 2022", "now": false, "tag": "", "promo": false, "pts": ["تطوير مواقع ويب باستخدام PHP وقواعد البيانات ضمن فريق التطوير."]}, {"role": "مطور تطبيقات ويب – عمل حر", "org": "E-MAD، عن بُعد", "d": "ديسمبر 2021 – مارس 2022", "now": false, "tag": "بالتوازي مع العمل الوظيفي", "promo": false, "pts": ["تطوير تطبيقات ويب ديناميكية ومتجاوبة باستخدام HTML وCSS وJavaScript وPHP وAJAX وLaravel.", "ربط REST APIs وتحسين سرعة المواقع عبر تحسين الاستعلامات.", "توجيه فريق تطوير يعمل على منصة إدارية."]}, {"role": "مدرب حاسب آلي", "org": "المركز الدولي للغات والكمبيوتر (ILC)، كفر الشيخ", "d": "يوليو 2021 – نوفمبر 2023", "now": false, "tag": "", "promo": false, "pts": ["تدريب الحاسب الآلي والبرمجة.", "التعاون في الأنشطة التدريبية مع iSchool وUdacity وalmentor ضمن مبادرة أشبال مصر الرقمية."]}], "edu": [{"t": "بكالوريوس نظم المعلومات الإدارية", "o": "المعهد العالي للإدارة وتكنولوجيا المعلومات (HIMIT)، كفر الشيخ", "d": "2018 – 2022", "x": "مشروع التخرج: تطوير نظام متكامل لإدارة مطعم إلكتروني (PHP، CRUD، تصميم قاعدة البيانات).", "aw": "حاصل على لقب الطالب المثالي بالكلية في السنة الثالثة."}], "skills": [{"t": "منصات وأدوات الذكاء الاصطناعي", "rows": [{"items": ["OpenAI ChatGPT", "Anthropic Claude", "Google Gemini", "Google Antigravity", "Large Language Models (LLMs)"], "hi": true}]}, {"t": "المهارات الإدارية", "rows": [{"items": ["التخطيط التشغيلي وتطوير إجراءات العمل", "تحليل النظم ومتطلبات الأعمال", "إدارة وتنسيق المشاريع التقنية", "تحليل البيانات وإعداد التقارير", "التحول الرقمي وتحسين الأداء المؤسسي", "حل المشكلات ودعم اتخاذ القرارات"]}]}, {"t": "تقنيات الأعمال", "rows": [{"items": ["Microsoft Word", "Microsoft Excel", "Excel Online", "Microsoft PowerPoint", "Microsoft Access", "Management Information Systems"]}]}, {"t": "تطوير الويب", "rows": [{"items": ["HTML5", "CSS3", "JavaScript", "PHP", "Laravel", "AJAX", "REST APIs"]}]}, {"t": "الخوادم وقواعد البيانات", "rows": [{"items": ["SQL", "MySQL", "Database Design", "CRUD Operations", "Query Optimization", "API Integration"]}]}, {"t": "أدوات التطوير", "rows": [{"items": ["Git", "GitHub", "Version Control", "AI-Assisted Development"]}]}, {"t": "البنية التحتية والأمن السيبراني", "rows": [{"items": ["Networking – CCNA Training", "Windows Server – MCSA Training", "Cybersecurity Fundamentals"]}]}, {"t": "PortSwigger Web Security Academy", "note": "تدريب عملي في أمن تطبيقات الويب: حل 68 مختبرًا باستخدام Burp Suite (25 مبتدئ، 37 متوسط، 6 متقدم).", "wide": true, "rows": [{"lbl": "تركيز:", "items": ["XSS", "SQL Injection", "XXE", "Filter Bypass", "CSP Bypass"], "hi": true}, {"lbl": "إلمام:", "items": ["Path Traversal", "OS Command Injection", "Access Control", "OAuth"]}]}], "h": {"present": "حتى الآن"}}, "en": {"dir": "ltr", "name": "Mohammed Sharaf Bassiouni", "title": "Technical Administration | AI-Powered Business Operations | Software Development", "location": "Makkah, Saudi Arabia", "summary": "A specialist in technical administration and institutional operations development, with experience spanning administration, software development, and artificial intelligence, and an academic background in Management Information Systems. Working within the General Administration of Umm Al-Qura Higher Training Institute, I apply administrative knowledge and technical expertise to build smart digital solutions, improve ways of working, and raise operational efficiency, contributing to digital transformation and stronger institutional performance.", "ai": ["Prompt Engineering & AI Solutions", "AI Workflow Automation", "AI-Assisted Software Development", "AI-Powered Data Analysis & Decision Support", "AI-Driven Digital Transformation"], "promo": ["Promoted within 11 months", "From Administrative IT Trainer to the General Administration"], "vision": "My vision is to integrate business administration, software development, and artificial intelligence to build smarter workplaces and enhance productivity, efficiency, and innovation.", "exp": [{"role": "Technical Administrator – General Administration", "org": "Umm Al-Qura Higher Training Institute, Makkah", "d": "Jan 22, 2025 – Present", "now": true, "tag": "", "promo": true, "pts": ["Develop institutional operations and automate procedures using artificial intelligence.", "Analyze administrative needs and design technical and operational solutions.", "Develop academic planning, training schedules, and trainee data management processes.", "Analyze data and prepare reports that support decision-making.", "Develop academic content, documentation, and operating guides.", "Contribute to digital transformation and institutional efficiency."]}, {"role": "Administrative IT Trainer", "org": "Umm Al-Qura Higher Training Institute, Makkah", "d": "Feb 13, 2024 – Jan 21, 2025", "now": false, "tag": "", "promo": false, "pts": ["Delivered administrative IT training programs to the institute's trainees."]}, {"role": "Computer Trainer, Programming (freelance basis)", "org": "Courses Zone Academy for Consulting & Software Training, Kafr El‑Sheikh", "d": "Jul 2023 – Dec 2023", "now": false, "tag": "", "promo": false, "pts": ["Trained participants in programming concepts through a simplified, hands-on approach.", "Positive trainee feedback, documented in the academy's experience letter."]}, {"role": "Web Developer (PHP)", "org": "Createivo, Web Design & Development Department, Mansoura", "d": "Jul 2022 – Sep 2022", "now": false, "tag": "", "promo": false, "pts": ["Developed websites with PHP and databases as part of the development team."]}, {"role": "Web Application Developer – Freelance", "org": "E-MAD, Remote", "d": "Dec 2021 – Mar 2022", "now": false, "tag": "Concurrent with employment", "promo": false, "pts": ["Built dynamic, responsive web applications with HTML, CSS, JavaScript, PHP, AJAX, and Laravel.", "Integrated REST APIs and improved site speed through query optimization.", "Mentored a development team working on a management platform."]}, {"role": "Computer Trainer", "org": "International Computer & Languages Center (ILC), Kafr El‑Sheikh", "d": "Jul 2021 – Nov 2023", "now": false, "tag": "", "promo": false, "pts": ["Delivered computer and programming training.", "Collaborated in training activities with iSchool, Udacity, and almentor as part of the Digital Egypt Cubs Initiative."]}], "edu": [{"t": "BSc in Management Information Systems", "o": "Higher Institute of Management & Information Technology (HIMIT), Kafr El‑Sheikh", "d": "2018 – 2022", "x": "Graduation project: an integrated electronic restaurant management system (PHP, CRUD, database design).", "aw": "Awarded the Model Student title at the college in the third year."}], "skills": [{"t": "AI Platforms & Tools", "rows": [{"items": ["OpenAI ChatGPT", "Anthropic Claude", "Google Gemini", "Google Antigravity", "Large Language Models (LLMs)"], "hi": true}]}, {"t": "Management Skills", "rows": [{"items": ["Operational Planning & Process Improvement", "Business & Systems Analysis", "Technical Project Coordination", "Data Analysis & Reporting", "Digital Transformation & Operational Efficiency", "Problem-Solving & Decision Support"]}]}, {"t": "Business Technologies", "rows": [{"items": ["Microsoft Word", "Microsoft Excel", "Excel Online", "Microsoft PowerPoint", "Microsoft Access", "Management Information Systems"]}]}, {"t": "Web Development", "rows": [{"items": ["HTML5", "CSS3", "JavaScript", "PHP", "Laravel", "AJAX", "REST APIs"]}]}, {"t": "Backend & Database", "rows": [{"items": ["SQL", "MySQL", "Database Design", "CRUD Operations", "Query Optimization", "API Integration"]}]}, {"t": "Development Tools", "rows": [{"items": ["Git", "GitHub", "Version Control", "AI-Assisted Development"]}]}, {"t": "IT Infrastructure & Cybersecurity", "rows": [{"items": ["Networking – CCNA Training", "Windows Server – MCSA Training", "Cybersecurity Fundamentals"]}]}, {"t": "PortSwigger Web Security Academy", "note": "Hands-on web application security: solved 68 labs with Burp Suite (25 Apprentice, 37 Practitioner, 6 Expert).", "wide": true, "rows": [{"lbl": "Focus:", "items": ["XSS", "SQL Injection", "XXE", "Filter Bypass", "CSP Bypass"], "hi": true}, {"lbl": "Familiar:", "items": ["Path Traversal", "OS Command Injection", "Access Control", "OAuth"]}]}], "h": {"present": "Present"}}}, "ui": {"ar": {"docTitle": "محمد شرف بسيوني | السيرة الذاتية", "mono": "M_A", "nav": [["ai", "الذكاء الاصطناعي"], ["exp", "الخبرات"], ["skills", "المهارات"], ["certs", "الشهادات"], ["projects", "المشاريع"], ["trainees", "الفعاليات"], ["contact", "تواصل"]], "kick": "متاح للتواصل والفرص المهنية", "since": "في مجال التقنية منذ 2021", "degree": "بكالوريوس نظم المعلومات الإدارية", "cvMine": "حمّل السيرة PDF", "cvOther": "English CV", "contactBtn": "تواصل معي", "conT": "اسأل سيرتي الذاتية", "conS": "إجابات مكتوبة من بياناتي الحقيقية", "live": "تجريبي", "ph": "اكتب سؤالك، مثل: ما خبرته في الذكاء الاصطناعي؟", "note": "يعمل داخل الصفحة من دون إنترنت أو API، ويطابق سؤالك مع إجابات أعددتها مسبقًا.", "hello": "أهلًا بك. أنا نسخة تفاعلية من سيرة محمد شرف. اختر سؤالًا من الأسفل أو اكتب سؤالك عن خبراته وشهاداته وكيف يوظف الذكاء الاصطناعي في تطوير العمليات المؤسسية.", "chips": [["ai", "كيف يستخدم الذكاء الاصطناعي؟"], ["who", "من هو محمد؟"], ["exp", "ما خبراته؟"], ["sec", "خبرته في الأمن السيبراني"], ["certs", "ما شهاداته؟"], ["contact", "كيف أتواصل معه؟"]], "goto": "اعرض القسم في الصفحة", "fallback": "لم أجد إجابة دقيقة لهذا السؤال في سيرتي. جرّب أن تسأل عن الذكاء الاصطناعي أو الخبرات أو الشهادات أو المهارات أو التعليم أو طريقة التواصل، أو راسلني مباشرة وسأرد عليك.", "aiH": "مهارات الذكاء الاصطناعي", "aiL": "أوظف الذكاء الاصطناعي لتطوير العمليات المؤسسية بطريقة عمل ثابتة: قواعد واضحة يطبقها الذكاء الاصطناعي، ومراجعة بشرية قبل أي نتيجة.", "flow": [["الطلب", "محادثة عميل أو بيانات أو مهمة متكررة"], ["القواعد", "تعليمات وقوالب مكتوبة مسبقًا"], ["الذكاء الاصطناعي", "يصنّف ويحلل ويصيغ"], ["المراجعة", "تدقيق بشري قبل الإرسال"], ["النتيجة", "سجل محدّث أو تقرير أو رد جاهز"]], "expH": "المسار المهني", "expL": "من تدريس البرمجة في مصر إلى الإدارة العامة في معهد أم القرى بمكة المكرمة، مع ترقية خلال 11 شهرًا.", "eduH": "المؤهل الأكاديمي", "skH": "المهارات", "skL": "أدوات الذكاء الاصطناعي، والمهارات الإدارية، والتقنيات التي أعمل بها.", "ceH": "الشهادات وخطابات الخبرة", "ceL": "اضغط على أي شهادة لعرضها بحجمها الكامل.", "filters": [["all", "الكل"], ["cert", "الشهادات والعضويات"], ["letter", "خطابات الخبرة"], ["acad", "أكاديمي"]], "priv": "أُخفيت أرقام الهوية الشخصية من خطابات الخبرة حفاظًا على الخصوصية.", "pjH": "أبرز المشاريع والمبادرات", "pjL": "مع توضيح حالة كل مشروع: منفذ أو تصميم آلية أو قيد التطوير.", "tags": {"yt": "تعليم الذكاء الاصطناعي", "ai": "الذكاء الاصطناعي في الإدارة", "ops": "تطوير العمليات", "web": "تطوير الويب"}, "ctH": "لنعمل معًا", "ctL": "يسعدني تواصلك بخصوص فرصة عمل أو تدريب أو مشروع لتطوير العمليات المؤسسية بالذكاء الاصطناعي.", "copy": "نسخ البريد", "copied": "تم النسخ", "copyFail": "انسخه يدويًا", "wa": "راسلني على واتساب", "li": "الملف المهني", "yt": "قناتي التعليمية", "gh": "مستودعات الكود", "foot": "© 2026 محمد شرف بسيوني  M_A", "toolsH": "المنصات والأدوات:", "visH": "ثلاثة مجالات، رؤية واحدة", "disc": ["الإدارة", "الذكاء الاصطناعي", "تطوير البرمجيات"], "discC": "تطوير العمليات المؤسسية بالذكاء الاصطناعي", "st": {"done": "منفذ", "des": "تصميم آلية", "wip": "قيد التطوير"}, "galH": "التدريب والفعاليات", "galL": "لحظات من ورش العمل والفعاليات واللقاءات في معهد أم القرى العالي للتدريب. اضغط على أي صورة لعرضها بحجم كامل.", "galEmpty": "صور التدريب ستُضاف قريبًا"}, "en": {"docTitle": "Mohammed Sharaf Bassiouni | CV", "mono": "M_A", "nav": [["ai", "AI"], ["exp", "Experience"], ["skills", "Skills"], ["certs", "Certificates"], ["projects", "Projects"], ["trainees", "Events"], ["contact", "Contact"]], "kick": "Open to opportunities", "since": "In tech since 2021", "degree": "BSc Management Information Systems", "cvMine": "Download CV (PDF)", "cvOther": "السيرة بالعربية", "contactBtn": "Contact me", "conT": "Ask my CV", "conS": "Answers written from my real record", "live": "Beta", "ph": "Type a question, e.g. how does he use AI?", "note": "Runs inside the page with no internet or API, matching your question to answers I prepared.", "hello": "Hi, I'm an interactive version of Mohammed Sharaf's CV. Pick a question below or type your own about his experience, certificates and how he uses AI to develop business operations.", "chips": [["ai", "How does he use AI?"], ["who", "Who is Mohammed?"], ["exp", "His experience"], ["sec", "Cybersecurity practice"], ["certs", "Certificates"], ["contact", "How to reach him"]], "goto": "Show this section", "fallback": "I couldn't find a precise answer to that in my CV. Try asking about AI, experience, certificates, skills, education or how to get in touch, or message me directly.", "aiH": "AI skills", "aiL": "I use AI to develop business operations through a steady way of working: clear rules that AI applies, and a human review before any result goes out.", "flow": [["Request", "A customer chat, a dataset or a recurring task"], ["Rules", "Instructions and templates written in advance"], ["AI", "Classifies, analyses and drafts"], ["Review", "Human check before sending"], ["Result", "Updated log, report or ready reply"]], "expH": "Career path", "expL": "From teaching programming in Egypt to the General Administration of Umm Al-Qura Institute in Makkah, with a promotion within 11 months.", "eduH": "Education", "skH": "Skills", "skL": "AI tools, management skills and the technology I work with.", "ceH": "Certificates & experience letters", "ceL": "Select any certificate to view it full size.", "filters": [["all", "All"], ["cert", "Certificates & memberships"], ["letter", "Experience letters"], ["acad", "Academic"]], "priv": "National ID numbers are hidden on the experience letters for privacy.", "pjH": "Selected projects & initiatives", "pjL": "Each with its status: built, designed or in progress.", "tags": {"yt": "Teaching AI", "ai": "AI in administration", "ops": "Operations development", "web": "Web development"}, "ctH": "Let's work together", "ctL": "Get in touch about a role, a training programme or a project to develop business operations with AI.", "copy": "Copy email", "copied": "Copied", "copyFail": "Copy it manually", "wa": "Message me on WhatsApp", "li": "Professional profile", "yt": "My teaching channel", "gh": "Code repositories", "foot": "© 2026 Mohammed Sharaf Bassiouni  M_A", "toolsH": "Platforms & tools:", "visH": "Three Disciplines, One Vision", "disc": ["Business Administration", "Artificial Intelligence", "Software Development"], "discC": "AI-Powered Business Operations", "st": {"done": "Built", "des": "Designed", "wip": "In progress"}, "galH": "Training & events", "galL": "Moments from workshops, events and meetings at Umm Al-Qura Higher Training Institute. Select any photo to view it full size.", "galEmpty": "Training photos coming soon"}}, "certs": [{"f": "sce-membership", "k": "cert", "ar": ["عضوية الهيئة السعودية للمهندسين", "أخصائي نظم معلومات إدارية، 2024"], "en": ["Saudi Council of Engineers membership", "Specialist, MIS, 2024"]}, {"f": "ccna-course", "k": "cert", "ar": ["دورة CCNA في الشبكات", "HELPER for Training، سبتمبر 2024"], "en": ["CCNA networking course", "HELPER for Training, Sep 2024"]}, {"f": "mcsa-course", "k": "cert", "ar": ["دورة MCSA في Windows Server", "HELPER for Training، ديسمبر 2024"], "en": ["MCSA Windows Server course", "HELPER for Training, Dec 2024"]}, {"f": "createivo-course", "k": "cert", "ar": ["مطور ويب معتمد TP-102", "Createivo، ديسمبر 2021"], "en": ["Certified Web Developer TP-102", "Createivo, Dec 2021"]}, {"f": "cisco-cybersecurity", "k": "cert", "ar": ["مقدمة في الأمن السيبراني", "أكاديمية سيسكو، نوفمبر 2020"], "en": ["Introduction to Cybersecurity", "Cisco Networking Academy, Nov 2020"], "byLang": true}, {"f": "cisco-get-connected", "k": "cert", "ar": ["Get Connected", "أكاديمية سيسكو، نوفمبر 2020"], "en": ["Get Connected", "Cisco Networking Academy, Nov 2020"]}, {"f": "ilc-experience", "k": "letter", "ar": ["شهادة خبرة مدرب حاسب", "المركز الدولي للغات والكمبيوتر، 2021 – 2023"], "en": ["Experience letter, computer trainer", "ILC, 2021 – 2023"]}, {"f": "courseszone-experience", "k": "letter", "ar": ["شهادة خبرة مدرب برمجة", "أكاديمية كورسيز زون، 2023"], "en": ["Experience letter, programming trainer", "Courses Zone Academy, 2023"]}, {"f": "createivo-work", "k": "letter", "ar": ["شهادة خبرة مطور ويب PHP", "Createivo، 2022"], "en": ["Experience letter, PHP web developer", "Createivo, 2022"]}, {"f": "graduation-project", "k": "acad", "ar": ["مشروع التخرج: نظام إدارة مطعم إلكتروني", "HIMIT كفر الشيخ، 2021 / 2022"], "en": ["Graduation project: restaurant management system", "HIMIT Kafr El-Sheikh, 2021 / 2022"]}], "projects": [{"url": "https://www.youtube.com/@mohamedsharaf9000", "tag": "yt", "ar": ["قناة م. محمد شرف على يوتيوب", "حلقات عربية تشرح الذكاء الاصطناعي بأسلوب مبسط ومبني على مصادر موثوقة، منها تاريخ الذكاء الاصطناعي والذكاء الاصطناعي التوليدي، بموشن جرافيك من إنتاجي.", "شاهد القناة"], "en": ["Eng. Mohamed Sharaf on YouTube", "Arabic episodes that explain AI simply and from reliable sources, including the history of AI and generative AI, with motion graphics I produce myself.", "Watch the channel"]}, {"tag": "ai", "st": "done", "ar": ["MSH – Smart Administration Workspace", "لوحة تشغيل شخصية لإدارة المهام والمتابعات وقوالب الردود والتقويم التدريبي."], "en": ["MSH – Smart Administration Workspace", "A personal operations dashboard for tasks, follow-ups, reply templates, and the training calendar."]}, {"tag": "ops", "st": "des", "ar": ["Training Schedule Management", "تصميم آليات تنظيم الجداول التدريبية وتوزيع الموارد والتحقق من التعارضات."], "en": ["Training Schedule Management", "Designed processes for organizing training schedules, allocating resources, and detecting conflicts."]}, {"tag": "ops", "st": "wip", "ar": ["Training Management Automation", "تطوير آليات إسناد المقررات وتوزيع المتدربين على المجموعات التدريبية."], "en": ["Training Management Automation", "Developing processes for assigning courses and distributing trainees across training groups."]}, {"tag": "ai", "st": "done", "ar": ["AI-Powered Academic Development", "توظيف الذكاء الاصطناعي في تطوير المقررات والحقائب التدريبية وبنوك الأسئلة والوثائق الأكاديمية."], "en": ["AI-Powered Academic Development", "Used AI to develop courses, training packages, question banks, and academic documents."]}, {"tag": "web", "st": "done", "ar": ["Web Development Projects", "تطوير تطبيقات الويب وأنظمة CRM وتطبيقات إدارة المطاعم باستخدام البرمجة وقواعد البيانات."], "en": ["Web Development Projects", "Web applications, CRM systems, and restaurant management applications built with code and databases."]}], "qa": [{"id": "who", "go": "top", "k": ["من", "مين", "نبذة", "عرف", "who", "about", "yourself", "introduce", "summary"], "ar": "محمد شرف بسيوني، إداري تقني بالإدارة العامة في معهد أم القرى العالي للتدريب بمكة المكرمة. متخصص في الإدارة التقنية وتطوير العمليات المؤسسية، ويجمع بين الإدارة وتطوير البرمجيات والذكاء الاصطناعي، مع بكالوريوس نظم المعلومات الإدارية.", "en": "Mohammed Sharaf Bassiouni is a technical administrator in the General Administration of Umm Al-Qura Higher Training Institute in Makkah. He specializes in technical administration and institutional operations development, combining administration, software development and AI, with a BSc in Management Information Systems."}, {"id": "ai", "go": "ai", "k": ["ذكاء", "اصطناعي", "الاصطناعي", "ai", "gpt", "chatgpt", "claude", "gemini", "prompt", "أتمتة", "اتمتة", "automation", "artificial", "llm"], "ar": "يركز على خمس مهارات: هندسة الأوامر وتصميم حلول الذكاء الاصطناعي، وأتمتة العمليات الإدارية، وتطوير البرمجيات المدعوم بالذكاء الاصطناعي، وتحليل البيانات ودعم القرار، والتحول الرقمي. ويعمل بأدوات ChatGPT وClaude وGemini وGoogle Antigravity.", "en": "He focuses on five skills: prompt engineering and AI solutions, AI workflow automation, AI-assisted software development, AI-powered data analysis and decision support, and AI-driven digital transformation. He works with ChatGPT, Claude, Gemini and Google Antigravity."}, {"id": "exp", "go": "exp", "k": ["خبر", "خبرة", "خبرات", "عمل", "وظيف", "اشتغل", "ترقية", "experience", "work", "job", "career", "jobs", "promotion"], "ar": "منذ 22 يناير 2025 إداري تقني بالإدارة العامة في معهد أم القرى، بعد ترقيته خلال 11 شهرًا من عمله مدربًا لتقنية المعلومات الإدارية. وقبلها عمل مدرب برمجة في أكاديمية كورسيز زون (2023)، ومطور ويب PHP في Createivo (2022)، ومطور تطبيقات ويب حر مع E-MAD (ديسمبر 2021 – مارس 2022)، ومدرب حاسب آلي في المركز الدولي للغات والكمبيوتر (2021 – 2023).", "en": "Since January 22, 2025 he has been a technical administrator in UQT's General Administration, promoted within 11 months from administrative IT trainer. Before that: programming trainer at Courses Zone Academy (2023), PHP web developer at Createivo (2022), freelance web application developer with E-MAD (Dec 2021 – Mar 2022), and computer trainer at ILC (2021 – 2023)."}, {"id": "sec", "go": "skills", "k": ["أمن", "امن", "سيبراني", "اختراق", "ثغرات", "portswigger", "burp", "xss", "sql injection", "security", "cyber", "hacking", "pentest"], "ar": "حل 68 مختبرًا عمليًا في PortSwigger Web Security Academy باستخدام Burp Suite (25 مبتدئ، 37 متوسط، 6 متقدم)، بتركيز على XSS وSQL Injection وXXE وتجاوز الفلاتر وسياسات CSP، مع إلمام بـ Path Traversal وOS Command Injection وAccess Control وOAuth. ولديه شهادة مقدمة في الأمن السيبراني من سيسكو.", "en": "He solved 68 hands-on labs in the PortSwigger Web Security Academy with Burp Suite (25 Apprentice, 37 Practitioner, 6 Expert), focusing on XSS, SQL Injection, XXE, filter and CSP bypass, and is familiar with Path Traversal, OS Command Injection, Access Control and OAuth. He also holds Cisco's Introduction to Cybersecurity."}, {"id": "certs", "go": "certs", "k": ["شهاد", "شهادة", "شهادات", "دورة", "دورات", "عضوية", "هيئة", "ccna", "mcsa", "cisco", "سيسكو", "شبكات", "certificate", "certificates", "course", "network", "networking", "membership"], "ar": "شهادات مهنية: مطور ويب معتمد (TP-102) من Createivo، ومقدمة في الأمن السيبراني وGet Connected من أكاديمية سيسكو، وICDL. برامج تدريبية: CCNA وMCSA من HELPER for Training عام 2024. وعضوية الهيئة السعودية للمهندسين أخصائي نظم معلومات إدارية (2024 – 2026). كل الشهادات معروضة في الأسفل.", "en": "Professional certificates: Certified Web Developer (TP-102) from Createivo, Cisco's Introduction to Cybersecurity and Get Connected, and ICDL. Training programs: CCNA and MCSA at HELPER for Training in 2024. Membership: Saudi Council of Engineers, MIS Specialist (2024 – 2026). All certificates are shown below."}, {"id": "skills", "go": "skills", "k": ["مهار", "مهارة", "مهارات", "تقني", "برمج", "php", "laravel", "excel", "اكسل", "إكسل", "skill", "skills", "stack", "programming", "tech"], "ar": "مهارات إدارية مثل التخطيط التشغيلي وتحليل النظم وتنسيق المشاريع التقنية وتحليل البيانات، وتقنيات أعمال Microsoft Office وExcel Online، وتطوير ويب بـ HTML5 وCSS3 وJavaScript وPHP وLaravel وREST APIs، وقواعد بيانات SQL وMySQL، وأدوات Git وGitHub.", "en": "Management skills such as operational planning, systems analysis, technical project coordination and data analysis; business technologies (Microsoft Office, Excel Online); web development with HTML5, CSS3, JavaScript, PHP, Laravel and REST APIs; SQL and MySQL databases; Git and GitHub."}, {"id": "edu", "go": "exp", "k": ["تعليم", "دراسة", "جامعة", "بكالوريوس", "تخرج", "مثالي", "education", "degree", "study", "university", "graduation", "model student"], "ar": "بكالوريوس نظم المعلومات الإدارية من المعهد العالي للإدارة وتكنولوجيا المعلومات بكفر الشيخ (2018 – 2022)، وحصل على لقب الطالب المثالي بالكلية في السنة الثالثة، وكان مشروع تخرجه نظامًا متكاملًا لإدارة مطعم إلكتروني.", "en": "BSc in Management Information Systems from HIMIT, Kafr El-Sheikh (2018 – 2022). He was awarded the Model Student title at the college in his third year, and his graduation project was an integrated restaurant management system."}, {"id": "proj", "go": "projects", "k": ["مشروع", "مشاريع", "مبادرات", "msh", "جداول", "project", "projects", "initiatives", "portfolio"], "ar": "من أبرز مشاريعه: MSH لوحة تشغيل إدارية (منفذ)، وتطوير المحتوى الأكاديمي بالذكاء الاصطناعي (منفذ)، ومشاريع تطوير الويب (منفذ)، وآليات إدارة الجداول التدريبية (تصميم آلية)، وأتمتة إدارة التدريب (قيد التطوير).", "en": "Highlights: MSH, an administration workspace (built); AI-powered academic development (built); web development projects (built); training schedule management (designed); and training management automation (in progress)."}, {"id": "teach", "go": "trainees", "k": ["تدريب", "مدرب", "شرح", "يوتيوب", "قناة", "طلاب", "teach", "trainer", "training", "youtube", "channel", "mentor", "students"], "ar": "درّب على الحاسب والبرمجة منذ 2021، وتعاون في الأنشطة التدريبية مع iSchool وUdacity وalmentor ضمن مبادرة أشبال مصر الرقمية، ودرّب في أكاديمية كورسيز زون ومعهد أم القرى. واليوم يشرح الذكاء الاصطناعي بالعربية على قناته في يوتيوب.", "en": "He has trained learners in computing and programming since 2021, collaborated in training activities with iSchool, Udacity and almentor in the Digital Egypt Cubs Initiative, and trained at Courses Zone Academy and UQT. Today he explains AI in Arabic on his YouTube channel."}, {"id": "contact", "go": "contact", "k": ["تواصل", "اتصال", "رقم", "جوال", "ايميل", "إيميل", "بريد", "واتس", "contact", "email", "phone", "whatsapp", "reach", "hire"], "ar": "يسعده تواصلك عبر البريد sazxsazx987987@gmail.com أو واتساب أو لينكدإن، وتجد الأزرار في آخر الصفحة مع نسختي PDF من السيرة الذاتية بالعربية والإنجليزية.", "en": "You can reach him by email at sazxsazx987987@gmail.com, on WhatsApp or on LinkedIn. The buttons are at the end of the page, with the CV as a PDF in Arabic and English."}, {"id": "where", "go": "contact", "k": ["أين", "وين", "مدينة", "مكة", "يقيم", "سكن", "جنسية", "where", "location", "based", "city", "nationality"], "ar": "يقيم في مكة المكرمة بالمملكة العربية السعودية، وجنسيته مصرية.", "en": "He lives in Makkah, Saudi Arabia, and is Egyptian."}], "contact": {"phone": "+966 56 420 8813", "tel": "+966564208813", "email": "sazxsazx987987@gmail.com", "site": "https://m0hamedsharaf.github.io/", "linkedin": "https://www.linkedin.com/in/mohammed-sharaf-b4bb99239/", "github": "https://github.com/M0hamedSharaf", "youtube": "https://www.youtube.com/@mohamedsharaf9000", "phone_raw": "966564208813"}, "photos": [{"f": "workshop-closing", "c": "big", "ar": "ختام ورشة «مهارات التعامل في بيئة التدريب» بمعهد أم القرى العالي للتدريب، أكتوبر 2025", "en": "Closing of the “Skills for the Training Environment” workshop at Umm Al-Qura Institute, Oct 2025"}, {"f": "workshop-session", "c": "", "ar": "جلسة ورشة «مهارات التعامل في بيئة التدريب»، أكتوبر 2025", "en": "Workshop session, Oct 2025"}, {"f": "workshop-groupwork", "c": "", "ar": "نشاط جماعي خلال الورشة", "en": "Group activity during the workshop"}, {"f": "office", "c": "tall", "ar": "في مكتبي بمعهد أم القرى العالي للتدريب، نوفمبر 2024", "en": "At my office, Umm Al-Qura Institute, Nov 2024"}, {"f": "certificate", "c": "", "ar": "تسلّم شهادة حضور الورشة", "en": "Receiving the workshop certificate"}, {"f": "certificate-review", "c": "", "ar": "خلال تسليم شهادات الورشة", "en": "During the certificate presentation"}, {"f": "team-dec-2024", "c": "", "ar": "لقاء مع منسوبي المعهد، ديسمبر 2024", "en": "Meeting with institute staff, Dec 2024"}, {"f": "teamwork-dec-2024", "c": "", "ar": "ورشة عمل جماعية، ديسمبر 2024", "en": "Group workshop, Dec 2024"}], "tools": [["openai", "OpenAI ChatGPT"], ["claude", "Anthropic Claude"], ["googlegemini", "Google Gemini"], ["lucide-orbit", "Google Antigravity"], ["lucide-brain-circuit", "Large Language Models (LLMs)"]], "logos": {"openai": "<svg class=\"si\" aria-hidden=\"true\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M22.2819 9.8211a5.9847 5.9847 0 0 0-.5157-4.9108 6.0462 6.0462 0 0 0-6.5098-2.9A6.0651 6.0651 0 0 0 4.9807 4.1818a5.9847 5.9847 0 0 0-3.9977 2.9 6.0462 6.0462 0 0 0 .7427 7.0966 5.98 5.98 0 0 0 .511 4.9107 6.051 6.051 0 0 0 6.5146 2.9001A5.9847 5.9847 0 0 0 13.2599 24a6.0557 6.0557 0 0 0 5.7718-4.2058 5.9894 5.9894 0 0 0 3.9977-2.9001 6.0557 6.0557 0 0 0-.7475-7.0729zm-9.022 12.6081a4.4755 4.4755 0 0 1-2.8764-1.0408l.1419-.0804 4.7783-2.7582a.7948.7948 0 0 0 .3927-.6813v-6.7369l2.02 1.1686a.071.071 0 0 1 .038.052v5.5826a4.504 4.504 0 0 1-4.4945 4.4944zm-9.6607-4.1254a4.4708 4.4708 0 0 1-.5346-3.0137l.142.0852 4.783 2.7582a.7712.7712 0 0 0 .7806 0l5.8428-3.3685v2.3324a.0804.0804 0 0 1-.0332.0615L9.74 19.9502a4.4992 4.4992 0 0 1-6.1408-1.6464zM2.3408 7.8956a4.485 4.485 0 0 1 2.3655-1.9728V11.6a.7664.7664 0 0 0 .3879.6765l5.8144 3.3543-2.0201 1.1685a.0757.0757 0 0 1-.071 0l-4.8303-2.7865A4.504 4.504 0 0 1 2.3408 7.872zm16.5963 3.8558L13.1038 8.364 15.1192 7.2a.0757.0757 0 0 1 .071 0l4.8303 2.7913a4.4944 4.4944 0 0 1-.6765 8.1042v-5.6772a.79.79 0 0 0-.407-.667zm2.0107-3.0231l-.142-.0852-4.7735-2.7818a.7759.7759 0 0 0-.7854 0L9.409 9.2297V6.8974a.0662.0662 0 0 1 .0284-.0615l4.8303-2.7866a4.4992 4.4992 0 0 1 6.6802 4.66zM8.3065 12.863l-2.02-1.1638a.0804.0804 0 0 1-.038-.0567V6.0742a4.4992 4.4992 0 0 1 7.3757-3.4537l-.142.0805L8.704 5.459a.7948.7948 0 0 0-.3927.6813zm1.0976-2.3654l2.602-1.4998 2.6069 1.4998v2.9994l-2.5974 1.4997-2.6067-1.4997Z\"/></svg>", "claude": "<svg class=\"si\" aria-hidden=\"true\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"m4.7144 15.9555 4.7174-2.6471.079-.2307-.079-.1275h-.2307l-.7893-.0486-2.6956-.0729-2.3375-.0971-2.2646-.1214-.5707-.1215-.5343-.7042.0546-.3522.4797-.3218.686.0608 1.5179.1032 2.2767.1578 1.6514.0972 2.4468.255h.3886l.0546-.1579-.1336-.0971-.1032-.0972L6.973 9.8356l-2.55-1.6879-1.3356-.9714-.7225-.4918-.3643-.4614-.1578-1.0078.6557-.7225.8803.0607.2246.0607.8925.686 1.9064 1.4754 2.4893 1.8336.3643.3035.1457-.1032.0182-.0728-.164-.2733-1.3539-2.4467-1.445-2.4893-.6435-1.032-.17-.6194c-.0607-.255-.1032-.4674-.1032-.7285L6.287.1335 6.6997 0l.9957.1336.419.3642.6192 1.4147 1.0018 2.2282 1.5543 3.0296.4553.8985.2429.8318.091.255h.1579v-.1457l.1275-1.706.2368-2.0947.2307-2.6957.0789-.7589.3764-.9107.7468-.4918.5828.2793.4797.686-.0668.4433-.2853 1.8517-.5586 2.9021-.3643 1.9429h.2125l.2429-.2429.9835-1.3053 1.6514-2.0643.7286-.8196.85-.9046.5464-.4311h1.0321l.759 1.1293-.34 1.1657-1.0625 1.3478-.8804 1.1414-1.2628 1.7-.7893 1.36.0729.1093.1882-.0183 2.8535-.607 1.5421-.2794 1.8396-.3157.8318.3886.091.3946-.3278.8075-1.967.4857-2.3072.4614-3.4364.8136-.0425.0304.0486.0607 1.5482.1457.6618.0364h1.621l3.0175.2247.7892.522.4736.6376-.079.4857-1.2142.6193-1.6393-.3886-3.825-.9107-1.3113-.3279h-.1822v.1093l1.0929 1.0686 2.0035 1.8092 2.5075 2.3314.1275.5768-.3218.4554-.34-.0486-2.2039-1.6575-.85-.7468-1.9246-1.621h-.1275v.17l.4432.6496 2.3436 3.5214.1214 1.0807-.17.3521-.6071.2125-.6679-.1214-1.3721-1.9246L14.38 17.959l-1.1414-1.9428-.1397.079-.674 7.2552-.3156.3703-.7286.2793-.6071-.4614-.3218-.7468.3218-1.4753.3886-1.9246.3157-1.53.2853-1.9004.17-.6314-.0121-.0425-.1397.0182-1.4328 1.9672-2.1796 2.9446-1.7243 1.8456-.4128.164-.7164-.3704.0667-.6618.4008-.5889 2.386-3.0357 1.4389-1.882.929-1.0868-.0062-.1579h-.0546l-6.3385 4.1164-1.1293.1457-.4857-.4554.0608-.7467.2307-.2429 1.9064-1.3114Z\"/></svg>", "googlegemini": "<svg class=\"si\" aria-hidden=\"true\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M11.04 19.32Q12 21.51 12 24q0-2.49.93-4.68.96-2.19 2.58-3.81t3.81-2.55Q21.51 12 24 12q-2.49 0-4.68-.93a12.3 12.3 0 0 1-3.81-2.58 12.3 12.3 0 0 1-2.58-3.81Q12 2.49 12 0q0 2.49-.96 4.68-.93 2.19-2.55 3.81a12.3 12.3 0 0 1-3.81 2.58Q2.49 12 0 12q2.49 0 4.68.96 2.19.93 3.81 2.55t2.55 3.81\"/></svg>", "lucide-orbit": "<svg class=\"lu\" aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" stroke-linecap=\"round\" stroke-linejoin=\"round\" > <path d=\"M20.341 6.484A10 10 0 0 1 10.266 21.85\" /> <path d=\"M3.659 17.516A10 10 0 0 1 13.74 2.152\" /> <circle cx=\"12\" cy=\"12\" r=\"3\" /> <circle cx=\"19\" cy=\"5\" r=\"2\" /> <circle cx=\"5\" cy=\"19\" r=\"2\" /> </svg>", "lucide-brain-circuit": "<svg class=\"lu\" aria-hidden=\"true\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" stroke-linecap=\"round\" stroke-linejoin=\"round\" > <path d=\"M12 13h4\" /> <path d=\"M12 18h6a2 2 0 0 1 2 2v1\" /> <path d=\"M12 8h8\" /> <path d=\"M12 9a4.17 4.17 0 0 1-3 4\" /> <path d=\"M16 8V5a2 2 0 0 1 2-2\" /> <path d=\"M6 18a4 4 0 0 1-2-7.465\" /> <path d=\"M6.004 5.125a4 4 0 0 0-2.526 5.77\" /> <path d=\"M6.294 6.294A3 3 0 1 1 12 5v13a4 4 0 1 1-7.967-.518\" /> <circle cx=\"16\" cy=\"13\" r=\".5\" fill=\"currentColor\" /> <circle cx=\"18\" cy=\"3\" r=\".5\" fill=\"currentColor\" /> <circle cx=\"20\" cy=\"21\" r=\".5\" fill=\"currentColor\" /> <circle cx=\"20\" cy=\"8\" r=\".5\" fill=\"currentColor\" /> </svg>"}};
+const C=D.contact;
+const I={
+ mail:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>',
+ wa:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.7z"/><path d="M9 9.5c.3 2 2.5 4.2 4.5 4.5l1.2-1.2 1.8.9c-.3 1.2-1.3 1.8-2.4 1.6A7 7 0 0 1 8.5 9.7c-.2-1.1.4-2.1 1.6-2.4l.9 1.8z" fill="currentColor" stroke="none"/></svg>',
+ in:'<svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4" fill="currentColor"/><path d="M8 10.5v6M8 7.6v.1M11.5 16.5v-6m0 3c0-3 5-3.4 5 0v3" stroke="#1a1747" stroke-width="2" stroke-linecap="round" fill="none"/></svg>',
+ yt:'<svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="4" fill="currentColor"/><path d="M10 9l5 3-5 3z" fill="#1a1747"/></svg>',
+ gh:'<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="currentColor"/><path d="M9 20v-3c-2.6.6-3.2-1-3.6-2M15 20v-3c0-1 .2-1.7-.5-2.3 2.1-.3 3.6-1.2 3.6-4.1a3 3 0 0 0-.8-2.1 2.8 2.8 0 0 0-.1-2.2s-.7-.2-2.3.8a7.8 7.8 0 0 0-4.2 0C9.5 4.1 8.8 4.3 8.8 4.3a2.8 2.8 0 0 0-.1 2.2 3 3 0 0 0-.8 2.1c0 2.9 1.5 3.8 3.6 4.1-.4.4-.6 1-.6 1.7" fill="none" stroke="#1a1747" stroke-width="1.5" stroke-linecap="round"/></svg>',
+ dl:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>',
+ pin:'<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#7762FF" stroke-width="2"><path d="M12 21s-7-6.5-7-12a7 7 0 0 1 14 0c0 5.5-7 12-7 12z"/><circle cx="12" cy="9" r="2.4" fill="#7762FF"/></svg>',
+ cal:'<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#7762FF" stroke-width="2"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg>',
+ cap:'<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#7762FF" stroke-width="2" stroke-linejoin="round"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2.5 9 2.5 12 0v-5"/></svg>'
+};
+const FLOW=[
+ '<path d="M4 6h16v10H8l-4 4z" stroke-linejoin="round"/>',
+ '<path d="M6 4h9l3 3v13H6z M9 10h6M9 14h6M9 18h4" stroke-linejoin="round"/>',
+ '<path d="M12 3l2.2 5.3L20 9l-4.4 3.8L17 18.5 12 15.6 7 18.5l1.4-5.7L4 9l5.8-.7z" stroke-linejoin="round"/>',
+ '<circle cx="11" cy="11" r="6"/><path d="M16 16l4 4M8.5 11l2 2 3.5-4" stroke-linecap="round"/>',
+ '<path d="M5 12l4 4 10-10" stroke-linecap="round" stroke-linejoin="round"/>'
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let L='ar';try{const sv=localStorage.getItem('cvlang');if(sv==='ar'||sv==='en')L=sv}catch(e){}
+let filter='all',cur=[],ci=0,typing=null;
+const $=id=>document.getElementById(id);
+const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+
+function render(){
+ const d=D.cv[L],T=D.ui[L];
+ document.documentElement.lang=L;document.documentElement.dir=d.dir;
+ document.title=T.docTitle;
+ $('lang').textContent=L==='ar'?'EN':'ع';
+ const map=Object.assign({},T,{name:d.name,title:d.title,summary:d.summary});
+ document.querySelectorAll('[data-t]').forEach(el=>{const v=map[el.dataset.t];if(v!=null)el.textContent=v});
+ $('links').innerHTML=T.nav.map(([h,t])=>`<a href="#${h}">${esc(t)}</a>`).join('');
+ $('facts').innerHTML=`<li>${I.pin}<span>${esc(d.location)}</span></li><li>${I.cal}<span>${esc(T.since)}</span></li><li>${I.cap}<span>${esc(T.degree)}</span></li>`;
+ const cvb=`<a class="btn" href="cv/Mohamed-Sharaf-CV-${L==='ar'?'AR':'EN'}.pdf" target="_blank" rel="noopener">${I.dl}${esc(T.cvMine)}</a><a class="btn ghost" href="cv/Mohamed-Sharaf-CV-${L==='ar'?'EN':'AR'}.pdf" target="_blank" rel="noopener">${esc(T.cvOther)}</a>`;
+ $('cvbtns').innerHTML=cvb+`<a class="btn ghost" href="#contact">${esc(T.contactBtn)}</a>`;
+ $('cvs').innerHTML=cvb;
+ $('q').placeholder=T.ph;
+ $('chips').innerHTML=T.chips.map(([id,t])=>`<button type="button" data-id="${id}">${esc(t)}</button>`).join('');
+ $('flow').innerHTML=T.flow.map((s,i)=>`<div class="st"><div class="n"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8">${FLOW[i]}</svg></div><div><b>${esc(s[0])}</b><span>${esc(s[1])}</span></div></div>`).join('');
+ $('uses').innerHTML=d.ai.map((a,i)=>`<li><i>${i+1}</i><span>${esc(a)}</span></li>`).join('');
+ $('tools').innerHTML=`<b>${esc(T.toolsH)}</b>`+D.tools.map(([ic,n])=>`<span>${D.logos[ic]||''}${esc(n)}</span>`).join('');
+ $('vis').innerHTML=`<h3>${esc(T.visH)}</h3><p class="eq">${T.disc.map(esc).join(' + ')} = <b>${esc(T.discC)}</b></p><p>${esc(d.vision)}</p>`;
+ drawGal();
+ $('tl').innerHTML=d.exp.map(j=>`<li class="${j.now?'now':''}"><div class="job"><div class="jh"><h3>${esc(j.role)}</h3><span class="when">${esc(j.d)}</span></div><div class="org">${esc(j.org)}${j.tag?` <span class="xtag">${esc(j.tag)}</span>`:''}</div>${j.promo?`<div class="promo"><b>${esc(d.promo[0])}</b> <span>${esc(d.promo[1])}</span></div>`:''}<ul>${j.pts.map(p=>`<li>${esc(p)}</li>`).join('')}</ul></div></li>`).join('');
+ $('edu').innerHTML=d.edu.map(x=>`<div class="ed"><div class="jh"><h3>${esc(x.t)}</h3><span class="when">${esc(x.d)}</span></div><div class="org">${esc(x.o)}</div><p>${esc(x.x)}</p>${x.aw?`<p class="aw">${esc(x.aw)}</p>`:''}</div>`).join('');
+ $('sk').innerHTML=d.skills.map(g=>`<div class="sg${g.wide?' wide':''}"><h3>${esc(g.t)}</h3>${g.note?`<p class="note2">${esc(g.note)}</p>`:''}${g.rows.map(r=>`<div class="tags">${r.lbl?`<em>${esc(r.lbl)}</em>`:''}${r.items.map(x=>`<span${r.hi?' class="hi"':''}>${esc(x)}</span>`).join('')}</div>`).join('')}</div>`).join('');
+ $('filt').innerHTML=T.filters.map(([k,t])=>`<button type="button" data-k="${k}" aria-pressed="${k===filter}">${esc(t)}</button>`).join('');
+ drawVault();
+ $('pj').innerHTML=D.projects.map((p,i)=>{const t=p[L];return i===0?`<a class="p big" href="${esc(p.url)}" target="_blank" rel="noopener" style="text-decoration:none"><div class="play"></div><div class="tg">${esc(T.tags[p.tag])}</div><h3>${esc(t[0])}</h3><p>${esc(t[1])}</p><span class="btn">${esc(t[2])}</span></a>`:`<div class="p"><div class="pt"><div class="tg">${esc(T.tags[p.tag])}</div><span class="stt ${p.st}">${esc(T.st[p.st])}</span></div><h3>${esc(t[0])}</h3><p>${esc(t[1])}</p></div>`}).join('');
+ $('em').textContent=C.email;
+ $('cl').innerHTML=[[I.wa,'WhatsApp',T.wa,'https://wa.me/'+C.phone_raw],[I.in,'LinkedIn',T.li,C.linkedin],[I.yt,'YouTube',T.yt,C.youtube],[I.gh,'GitHub',T.gh,C.github]]
+  .map(([ic,b,s,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${ic}<span><b>${b}</b><small>${esc(s)}</small></span></a>`).join('');
+ resetChat();
+}
+function drawVault(){
+ const T=D.ui[L];
+ cur=D.certs.filter(c=>filter==='all'||c.k===filter);
+ $('vault').innerHTML=cur.map((c,i)=>{const f=c.byLang?c.f+'-'+L:c.f;return `<button type="button" class="cert" data-i="${i}"><span class="ph"><img src="assets/certs/${f}-thumb.jpg" alt="${esc(c[L][0])}" loading="eager" decoding="async"></span><b>${esc(c[L][0])}</b><small>${esc(c[L][1])}</small></button>`}).join('');
+}
+let box=[];
+function certItems(){return cur.map(c=>{const f=c.byLang?c.f+'-'+L:c.f;return {src:`assets/certs/${f}.jpg`,t:c[L][0],s:c[L][1]}})}
+function openCert(i){
+ ci=(i+box.length)%box.length;const c=box[ci];
+ $('di').src=c.src;$('di').alt=c.t;$('dt').textContent=c.t;$('ds').textContent=c.s||'';
+ if(!$('dlg').open)$('dlg').showModal();
+}
+function drawGal(){
+ const T=D.ui[L],P=D.photos;
+ if(!P.length){$('gal').innerHTML=Array.from({length:5},(_,i)=>`<div class="ph0${i===0?' big':''}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 8h3l2-3h6l2 3h3v11H4z" stroke-linejoin="round"/><circle cx="12" cy="13" r="3.5"/></svg>${i===0?`<span>${esc(T.galEmpty)}</span>`:''}</div>`).join('');return}
+ $('gal').innerHTML=P.map((p,i)=>`<button type="button" class="ph1${p.c?' '+p.c:''}" data-i="${i}"><img src="assets/students/${p.f}-thumb.jpg" alt="${esc(p[L])}" loading="lazy"><span>${esc(p[L])}</span></button>`).join('');
+}
+/* chat */
+function bubble(cls,html){const m=document.createElement('div');m.className='m '+cls;m.innerHTML=html;$('msgs').appendChild(m);$('msgs').scrollTop=$('msgs').scrollHeight;return m}
+function say(text,go){
+ const T=D.ui[L];clearInterval(typing);
+ const m=bubble('bot','<span></span><span class="caret"></span>'),s=m.firstChild;
+ const done=()=>{m.querySelector('.caret')?.remove();if(go){const a=document.createElement('a');a.className='go';a.href='#'+go;a.textContent=T.goto;m.appendChild(document.createElement('br'));m.appendChild(a)}$('msgs').scrollTop=$('msgs').scrollHeight};
+ if(reduce){s.textContent=text;return done()}
+ let i=0;typing=setInterval(()=>{i+=3;s.textContent=text.slice(0,i);$('msgs').scrollTop=$('msgs').scrollHeight;if(i>=text.length){clearInterval(typing);done()}},14);
+}
+function norm(s){return s.toLowerCase().replace(/[أإآ]/g,'ا').replace(/ة/g,'ه').replace(/ى/g,'ي').replace(/[^\p{L}\p{N}\s]/gu,' ')}
+function answer(q,id){
+ const T=D.ui[L];
+ let best=null;
+ if(id)best=D.qa.find(x=>x.id===id);
+ else{const n=norm(q);let sc=0;for(const x of D.qa){let s=0;for(const k of x.k){if(n.includes(norm(k)))s+=k.length>3?2:1}if(s>sc){sc=s;best=x}}}
+ if(best)say(best[L],best.go);else say(T.fallback);
+}
+function resetChat(){clearInterval(typing);$('msgs').innerHTML='';say(D.ui[L].hello)}
+/* events */
+$('lang').onclick=()=>{L=L==='ar'?'en':'ar';try{localStorage.setItem('cvlang',L)}catch(e){}render()};
+$('ask').onsubmit=e=>{e.preventDefault();const q=$('q').value.trim();if(!q)return;bubble('me',esc(q));$('q').value='';setTimeout(()=>answer(q),250)};
+$('chips').onclick=e=>{const b=e.target.closest('button');if(!b)return;bubble('me',esc(b.textContent));setTimeout(()=>answer('',b.dataset.id),250)};
+$('filt').onclick=e=>{const b=e.target.closest('button');if(!b)return;filter=b.dataset.k;document.querySelectorAll('#filt button').forEach(x=>x.setAttribute('aria-pressed',x===b));drawVault()};
+$('vault').onclick=e=>{const b=e.target.closest('.cert');if(b){box=certItems();openCert(+b.dataset.i)}};
+$('gal').onclick=e=>{const b=e.target.closest('.ph1');if(b){box=D.photos.map(p=>({src:`assets/students/${p.f}.jpg`,t:p[L],s:''}));openCert(+b.dataset.i)}};
+const step=dir=>{const v=$('vault'),w=v.querySelector('.cert')?.offsetWidth||280;const rtl=document.documentElement.dir==='rtl';v.scrollBy({left:(rtl?-dir:dir)*(w+18),behavior:reduce?'auto':'smooth'})};
+$('vp').onclick=()=>step(-1);$('vn').onclick=()=>step(1);
+$('vault').onkeydown=e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();const r=document.documentElement.dir==='rtl';step((e.key==='ArrowRight')!==r?1:-1)}};
+$('dx').onclick=()=>$('dlg').close();$('dprev').onclick=()=>openCert(ci-1);$('dnext').onclick=()=>openCert(ci+1);
+$('dlg').onclick=e=>{if(e.target===$('dlg'))$('dlg').close()};
+$('dlg').onkeydown=e=>{if(e.key==='ArrowLeft')openCert(ci+(document.documentElement.dir==='rtl'?1:-1));if(e.key==='ArrowRight')openCert(ci+(document.documentElement.dir==='rtl'?-1:1))};
+$('copy').onclick=async()=>{const T=D.ui[L];try{await navigator.clipboard.writeText(C.email);$('copy').textContent=T.copied}catch(e){$('copy').textContent=T.copyFail}setTimeout(()=>$('copy').textContent=T.copy,2200)};
+render();
+}
+</script>
+</body>
+</html>
